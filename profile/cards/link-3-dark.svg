@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="295" height="84" viewBox="0 0 295 84" role="img" aria-label="LinkedIn — Muhammed Sahal">
+<svg xmlns="http://www.w3.org/2000/svg" width="295" height="92" viewBox="0 0 295 92" role="img" aria-label="LinkedIn — Muhammed Sahal">
   <title>LinkedIn — Muhammed Sahal</title>
   <style><![CDATA[
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,d09GMgABAAAAAATQABAAAAAACRAAAAR2AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiQbHhwoBmA/U1RBVF4AbBEICoZQhVMLGAABNgIkAxgEIAWEPgcgDAcbZQdRVFH2kn11wAlcxXaKUBIZMiGGSKSPdcZx9XFnDBLqd8J7sgw+jIevNfT9vUsmuS0gKVSRLTsk1amrq01sgUgBwHhGVU38//vT3ZpZVN+LiPwkbX9cERtmncV0hY0Jz2HshE3MQLC878IggsQyDgfu638AddhRGAkTx0wXJV4NPJrxrIOyLcqqgUYwzrYqwPrXvwF+8gM9CP6gu8mB+vpBgWaAEOqFEIDdApVupjWMGWdwQLsS/v8PE8gBVjW+dfAWl7PQC0vqlWlWrFNDWlE4gMmseyzACAQS9XzG0HfSAripl0r++fcR8+fFsF4a9r59ShqQ6uilRQh1EtppQj+Ny5fEyw1Y+sh0Q0thgFGtCiFFK4BAgRRlrCNdRWqqYoFx3MaArDhYEtnhzWYBbfRrkvRiZEeKiMuofOkCw6D0e3BPnHDAPnvstKnga0Ns/LkGGXQAmhGdQSwDoFyokQJoLKn7dM9jLSarsZbrbXJLnr79VOedl3vOzGVVND31cXrOqubsfjyHtHjFkyd98qnHeeXTaHoyekZDFKOevPLx9EpbqhWP9KtGTZ/la3z0aPoK7c05mh4ITbdqTn2piqpj48cZK59GGO89jfcXaxZlj/gNKVfkchI6lHsci7KvlMU5vsc0c37E3Z7546O5M2ia55pMHsS9QloMqVPzdU2KKpqXjddytsCWOzV9IKLhC2EfAMcVR3POJx1R5ETZ6B/wKNVQr+p/3p+loX/r1D+qdU/Hdkuuo9yZ5FbSe9W0qiPaVmwp0DuAqolSud4egquTyqUqMXebgt8EZ3WjlpRWyHLt0fB+KQkegoNEQgHiMnao+H1oTjNqzuhEXG+YDr/dIY/BGHI7b3GZ73h0vC4j2lUlu3svQzqOeBJ9fxr8So4KWaUM040d+hblALItnNm9uBfK2BVWrWR4uOHYBaJOJAaHpVbNipEnVUrOS2JcHh/L0XkUC1t4n8naldaUrAASY+gJINLFFq9MIWb9DRPtirJlTbaCkVIixko80wL+OvEkMbSMjSqlnYx4ikRcKEEcHlKiXajR1CtrSurvl7Yh6aJr/r4NZKtm2eAXSssmhS6XXN1co6xssnhGdMl+efHt9NTB4hXN5aWD6eknaAHY3CvkyV1iVyJVcHlIIeEXIUukeQAIpNFl/VyHg3t9DV/riuIjvHxwZIeY/OLep5/8/1vJU3xArbRB6t8r06wJxL+eVTTwRdH9jQgGGpiTk98sGQIIZOvVOat2i76QcOcVClHW46ofFTp08x2dtHAHXWhwGl0aJoqu0YUBVWuIRbKgmQ4F5RGqaDkEra65lU5MkZNBytIqI6UlhLhFJMTElelElMkUkRKySoxysnJ22ETEVKSRilwiikoSU8+ax0DBQEffrpjndOYTN9SWkI6M8PLkRuYXxsvl5B1W/CL7qRJapJ3n6AAi2Ty5lUVRTlJEaGsrrKIsLqe4SLJ+pLYs32giQEUVkzD5vIogipCcDOoFlVK/a9/QxGfufwQDCIEX4//K1QA=') format('woff2');}
@@ -23,10 +23,10 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="294" height="83" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="294" height="91" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
   
-    <rect x="16" y="18" width="48" height="48" rx="9" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-    <g transform="translate(27, 29) scale(1.0833)">
+    <rect x="14" y="21" width="50" height="50" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+    <g transform="translate(26, 33) scale(1.0833)">
     <g fill="none" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="3" width="18" height="18" rx="3.5"/>
       <line x1="8" y1="10.5" x2="8" y2="16.5"/>
@@ -34,8 +34,8 @@
       <path d="M12 16.5v-6m0 2.2a2.5 2.5 0 0 1 4.5 1.5v2.3"/>
     </g>
   </g>
-    <text x="78" y="38" font-size="15.5" font-weight="700" fill="#FBF3EC">LinkedIn</text>
-    <text x="78" y="59" font-size="11.5" font-weight="400" fill="#A98F8B">Muhammed Sahal</text>
-    <rect class="sq-pivot ldot" x="268" y="16" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:180ms"/><rect class="sq-pivot ldot" x="268" y="30" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:255ms"/><rect class="sq-pivot ldot" x="268" y="44" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:330ms"/><rect class="sq-pivot ldot" x="268" y="58" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:405ms"/>
+    <text x="76" y="42" font-size="20" font-weight="700" fill="#FBF3EC">LinkedIn</text>
+    <text x="76" y="66" font-size="14" font-weight="400" fill="#A98F8B">Muhammed Sahal</text>
+    <rect class="sq-pivot ldot" x="270" y="18" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:180ms"/><rect class="sq-pivot ldot" x="270" y="33" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:255ms"/><rect class="sq-pivot ldot" x="270" y="48" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:330ms"/><rect class="sq-pivot ldot" x="270" y="63" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:405ms"/>
   
 </svg>
