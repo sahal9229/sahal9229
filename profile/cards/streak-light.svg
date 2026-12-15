@@ -416,7 +416,7 @@
 <rect class="sq-pivot cal" x="819.4" y="202.4" width="12.6" height="12.6" rx="2.5" fill="#F1E2DD" style="animation-delay:510ms"/>
 <rect class="sq-pivot cal" x="834.8" y="110.0" width="12.6" height="12.6" rx="2.5" fill="#F08A80" style="animation-delay:520ms"/>
 <rect class="sq-pivot cal" x="834.8" y="125.4" width="12.6" height="12.6" rx="2.5" fill="#F1E2DD" style="animation-delay:520ms"/>
-<rect class="sq-pivot cal" x="834.8" y="140.8" width="12.6" height="12.6" rx="2.5" fill="#F7C6BF" style="animation-delay:520ms"/>
+<rect class="sq-pivot cal" x="834.8" y="140.8" width="12.6" height="12.6" rx="2.5" fill="#F08A80" style="animation-delay:520ms"/>
     <text x="688" y="266" font-size="15.5" font-weight="400" text-anchor="end" fill="#7A5E5A">Less</text>
     <rect x="700" y="254" width="14" height="14" rx="3" fill="#F1E2DD"/><rect x="718" y="254" width="14" height="14" rx="3" fill="#F7C6BF"/><rect x="736" y="254" width="14" height="14" rx="3" fill="#F08A80"/><rect x="754" y="254" width="14" height="14" rx="3" fill="#E1141A"/><rect x="772" y="254" width="14" height="14" rx="3" fill="#9A0B10"/>
     <text x="798" y="266" font-size="15.5" font-weight="400" fill="#7A5E5A">More</text>
@@ -424,7 +424,7 @@
         <g>
           <rect x="886" y="76" width="360" height="72" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1.2"/>
           <text x="904" y="104" font-size="16" font-weight="400" fill="#7A5E5A">Total Contributions</text>
-          <text x="1228" y="107" font-size="25" font-weight="700" text-anchor="end" fill="#1E0B0C">231</text>
+          <text x="1228" y="107" font-size="25" font-weight="700" text-anchor="end" fill="#1E0B0C">232</text>
           <text x="904" y="132" font-size="14.5" font-weight="400" fill="#7A5E5A">Dec 14, 2025 – Dec 15, 2026</text>
         </g>
       
