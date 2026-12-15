@@ -29,33 +29,33 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   
     <g class="prj-body">
-      <rect x="28" y="28" width="16" height="16" rx="4" fill="#E1141A"/>
-      <text x="54" y="43" font-size="24" font-weight="700" fill="#FBF3EC">ML Lab</text>
-      <rect x="570" y="21" width="32" height="32" rx="7" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#FF5A5E">↗</text>
+      <rect x="28" y="28" width="16" height="16" rx="4" fill="#26a641"/>
+      <text x="54" y="43" font-size="24" font-weight="700" fill="#4493f8">ML Lab</text>
+      <rect x="570" y="21" width="32" height="32" rx="7" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#4493f8">↗</text>
 
-      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#A98F8B">Annotated Jupyter notebooks taking apart linear</text>
-      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#A98F8B">regression and decision trees from scratch.</text>
+      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#8b949e">Annotated Jupyter notebooks taking apart linear</text>
+      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#8b949e">regression and decision trees from scratch.</text>
 
-      <line x1="28" y1="150" x2="602" y2="150" stroke="#2E1A1C" stroke-width="1"/>
-      <rect x="28" y="180" width="13" height="13" rx="3" fill="#FF5A5E"/>
-      <text x="48" y="192" font-size="17" font-weight="400" fill="#FBF3EC">Jupyter</text>
+      <line x1="28" y1="150" x2="602" y2="150" stroke="#30363d" stroke-width="1"/>
+      <rect x="28" y="180" width="13" height="13" rx="3" fill="#f0883e"/>
+      <text x="48" y="192" font-size="17" font-weight="400" fill="#e6edf3">Jupyter</text>
       
-        <rect x="235" y="172" width="132" height="29" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="301" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#A98F8B">Scikit-learn</text>
-      
-
-        <rect x="375" y="172" width="114" height="29" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="432" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#A98F8B">Matplotlib</text>
+        <rect x="235" y="172" width="132" height="29" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <text x="301" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#8b949e">Scikit-learn</text>
       
 
-        <rect x="497" y="172" width="105" height="29" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-        <text x="549.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#A98F8B">Notebooks</text>
+        <rect x="375" y="172" width="114" height="29" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <text x="432" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#8b949e">Matplotlib</text>
+      
+
+        <rect x="497" y="172" width="105" height="29" rx="6" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+        <text x="549.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#8b949e">Notebooks</text>
       
     </g>
-    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#FF5A5E" style="animation-delay:270ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#5A0D12" style="animation-delay:325ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#9A1218" style="animation-delay:380ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:435ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#FF5A5E" style="animation-delay:490ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#5A0D12" style="animation-delay:545ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#9A1218" style="animation-delay:600ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:655ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#FF5A5E" style="animation-delay:710ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#5A0D12" style="animation-delay:765ms"/>
+    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#39d353" style="animation-delay:270ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#0e4429" style="animation-delay:325ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#006d32" style="animation-delay:380ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#26a641" style="animation-delay:435ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#39d353" style="animation-delay:490ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#0e4429" style="animation-delay:545ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#006d32" style="animation-delay:600ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#26a641" style="animation-delay:655ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#39d353" style="animation-delay:710ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#0e4429" style="animation-delay:765ms"/>
   
 </svg>

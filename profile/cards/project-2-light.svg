@@ -29,33 +29,33 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
   
     <g class="prj-body">
-      <rect x="28" y="28" width="16" height="16" rx="4" fill="#E1141A"/>
-      <text x="54" y="43" font-size="24" font-weight="700" fill="#1E0B0C">YOLOTraffic</text>
-      <rect x="570" y="21" width="32" height="32" rx="7" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#9A0B10">↗</text>
+      <rect x="28" y="28" width="16" height="16" rx="4" fill="#30a14e"/>
+      <text x="54" y="43" font-size="24" font-weight="700" fill="#0969da">YOLOTraffic</text>
+      <rect x="570" y="21" width="32" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#0969da">↗</text>
 
-      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#7A5E5A">Real-time vehicle detection and custom</text>
-      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#7A5E5A">multi-object tracker for video and CCTV feeds.</text>
+      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#656d76">Real-time vehicle detection and custom</text>
+      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#656d76">multi-object tracker for video and CCTV feeds.</text>
 
-      <line x1="28" y1="150" x2="602" y2="150" stroke="#EAD3CC" stroke-width="1"/>
-      <rect x="28" y="180" width="13" height="13" rx="3" fill="#9A0B10"/>
-      <text x="48" y="192" font-size="17" font-weight="400" fill="#1E0B0C">Python</text>
+      <line x1="28" y1="150" x2="602" y2="150" stroke="#d0d7de" stroke-width="1"/>
+      <rect x="28" y="180" width="13" height="13" rx="3" fill="#0969da"/>
+      <text x="48" y="192" font-size="17" font-weight="400" fill="#1f2328">Python</text>
       
-        <rect x="364" y="172" width="77" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="402.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">YOLOv8</text>
-      
-
-        <rect x="449" y="172" width="77" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="487.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">OpenCV</text>
+        <rect x="364" y="172" width="77" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="402.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">YOLOv8</text>
       
 
-        <rect x="534" y="172" width="68" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="568" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">NumPy</text>
+        <rect x="449" y="172" width="77" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="487.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">OpenCV</text>
+      
+
+        <rect x="534" y="172" width="68" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="568" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">NumPy</text>
       
     </g>
-    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:90ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:145ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#9A0B10" style="animation-delay:200ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#F7C6BF" style="animation-delay:255ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:310ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:365ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#9A0B10" style="animation-delay:420ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#F7C6BF" style="animation-delay:475ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:530ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:585ms"/>
+    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:90ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#30a14e" style="animation-delay:145ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#216e39" style="animation-delay:200ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#9be9a8" style="animation-delay:255ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:310ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#30a14e" style="animation-delay:365ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#216e39" style="animation-delay:420ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#9be9a8" style="animation-delay:475ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:530ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#30a14e" style="animation-delay:585ms"/>
   
 </svg>

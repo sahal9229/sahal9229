@@ -23,12 +23,12 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="294" height="91" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="294" height="91" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
   
-    <rect x="14" y="21" width="50" height="50" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-    <g transform="translate(26, 33) scale(1.0833)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#FBF3EC"/></g>
-    <text x="76" y="42" font-size="20" font-weight="700" fill="#FBF3EC">Email</text>
-    <text x="76" y="66" font-size="14" font-weight="400" fill="#A98F8B">msahalhere@gmail.com</text>
-    <rect class="sq-pivot ldot" x="270" y="18" width="10" height="10" rx="2.5" fill="#5A0D12" style="animation-delay:180ms"/><rect class="sq-pivot ldot" x="270" y="33" width="10" height="10" rx="2.5" fill="#9A1218" style="animation-delay:255ms"/><rect class="sq-pivot ldot" x="270" y="48" width="10" height="10" rx="2.5" fill="#E1141A" style="animation-delay:330ms"/><rect class="sq-pivot ldot" x="270" y="63" width="10" height="10" rx="2.5" fill="#FF5A5E" style="animation-delay:405ms"/>
+    <rect x="14" y="21" width="50" height="50" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <g transform="translate(26, 33) scale(1.0833)"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z" fill="#e6edf3"/></g>
+    <text x="76" y="42" font-size="20" font-weight="700" fill="#e6edf3">Email</text>
+    <text x="76" y="66" font-size="14" font-weight="400" fill="#8b949e">msahalhere@gmail.com</text>
+    <rect class="sq-pivot ldot" x="270" y="18" width="10" height="10" rx="2.5" fill="#0e4429" style="animation-delay:180ms"/><rect class="sq-pivot ldot" x="270" y="33" width="10" height="10" rx="2.5" fill="#006d32" style="animation-delay:255ms"/><rect class="sq-pivot ldot" x="270" y="48" width="10" height="10" rx="2.5" fill="#26a641" style="animation-delay:330ms"/><rect class="sq-pivot ldot" x="270" y="63" width="10" height="10" rx="2.5" fill="#39d353" style="animation-delay:405ms"/>
   
 </svg>

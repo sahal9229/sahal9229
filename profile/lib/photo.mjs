@@ -11,23 +11,23 @@ import sharp from 'sharp';
 function getSevenFaceShades(mode) {
   if (mode === 'light') {
     return [
-      '#6E060A',
-      '#8F0B10',
-      '#B51117',
-      '#DC181E',
-      '#EC524B',
-      '#F38D83',
-      '#F8C7BF',
+      '#144620',
+      '#216e39',
+      '#2da44e',
+      '#40c463',
+      '#6fdd8b',
+      '#9be9a8',
+      '#c7f4d2',
     ];
   }
   return [
-    '#3B080C',
-    '#5A0D12',
-    '#7E1016',
-    '#A8141B',
-    '#D81E24',
-    '#F54B50',
-    '#FF898C',
+    '#0b2e16',
+    '#0e4429',
+    '#145a32',
+    '#1f7a3e',
+    '#26a641',
+    '#39d353',
+    '#7ee787',
   ];
 }
 

@@ -78,7 +78,7 @@ function buildHtml(config) {
       font-size: 13px;
       font-weight: 600;
     }
-    button.active { background: #E1141A; border-color: #E1141A; color: #fff; }
+    button.active { background: #196fec; border-color: #4294f8; color: #fff; }
     .stage {
       max-width: 1840px;
       margin: 0 auto;

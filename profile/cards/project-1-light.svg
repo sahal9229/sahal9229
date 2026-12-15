@@ -29,33 +29,33 @@
       }
     }
   ]]></style>
-  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+  <rect x="0.5" y="0.5" width="629" height="243" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.2"/>
   
     <g class="prj-body">
-      <rect x="28" y="28" width="16" height="16" rx="4" fill="#E1141A"/>
-      <text x="54" y="43" font-size="24" font-weight="700" fill="#1E0B0C">Loop Engineering</text>
-      <rect x="570" y="21" width="32" height="32" rx="7" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#9A0B10">↗</text>
+      <rect x="28" y="28" width="16" height="16" rx="4" fill="#30a14e"/>
+      <text x="54" y="43" font-size="24" font-weight="700" fill="#0969da">Loop Engineering</text>
+      <rect x="570" y="21" width="32" height="32" rx="7" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+      <text x="586" y="43" font-size="18" font-weight="400" text-anchor="middle" fill="#0969da">↗</text>
 
-      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#7A5E5A">Autonomous build-review-iterate pipeline pairing</text>
-      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#7A5E5A">two AI CLIs in a closed feedback loop.</text>
+      <text x="28" y="88" font-size="17.5" font-weight="400" fill="#656d76">Autonomous build-review-iterate pipeline pairing</text>
+      <text x="28" y="114" font-size="17.5" font-weight="400" fill="#656d76">two AI CLIs in a closed feedback loop.</text>
 
-      <line x1="28" y1="150" x2="602" y2="150" stroke="#EAD3CC" stroke-width="1"/>
-      <rect x="28" y="180" width="13" height="13" rx="3" fill="#9A0B10"/>
-      <text x="48" y="192" font-size="17" font-weight="400" fill="#1E0B0C">Bash</text>
+      <line x1="28" y1="150" x2="602" y2="150" stroke="#d0d7de" stroke-width="1"/>
+      <rect x="28" y="180" width="13" height="13" rx="3" fill="#1a7f37"/>
+      <text x="48" y="192" font-size="17" font-weight="400" fill="#1f2328">Bash</text>
       
-        <rect x="313" y="172" width="105" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="365.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">AI Agents</text>
-      
-
-        <rect x="426" y="172" width="114" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="483" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">Automation</text>
+        <rect x="313" y="172" width="105" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="365.5" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">AI Agents</text>
       
 
-        <rect x="548" y="172" width="54" height="29" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-        <text x="575" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#7A5E5A">CLI</text>
+        <rect x="426" y="172" width="114" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="483" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">Automation</text>
+      
+
+        <rect x="548" y="172" width="54" height="29" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+        <text x="575" y="191" font-size="14.5" font-weight="400" text-anchor="middle" fill="#656d76">CLI</text>
       
     </g>
-    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#F7C6BF" style="animation-delay:0ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:55ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:110ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#9A0B10" style="animation-delay:165ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#F7C6BF" style="animation-delay:220ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:275ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#E1141A" style="animation-delay:330ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#9A0B10" style="animation-delay:385ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#F7C6BF" style="animation-delay:440ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#F08A80" style="animation-delay:495ms"/>
+    <rect class="sq-pivot prj" x="28" y="218" width="11" height="7" rx="1.8" fill="#9be9a8" style="animation-delay:0ms"/><rect class="sq-pivot prj" x="44" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:55ms"/><rect class="sq-pivot prj" x="60" y="218" width="11" height="7" rx="1.8" fill="#30a14e" style="animation-delay:110ms"/><rect class="sq-pivot prj" x="76" y="218" width="11" height="7" rx="1.8" fill="#216e39" style="animation-delay:165ms"/><rect class="sq-pivot prj" x="92" y="218" width="11" height="7" rx="1.8" fill="#9be9a8" style="animation-delay:220ms"/><rect class="sq-pivot prj" x="108" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:275ms"/><rect class="sq-pivot prj" x="124" y="218" width="11" height="7" rx="1.8" fill="#30a14e" style="animation-delay:330ms"/><rect class="sq-pivot prj" x="140" y="218" width="11" height="7" rx="1.8" fill="#216e39" style="animation-delay:385ms"/><rect class="sq-pivot prj" x="156" y="218" width="11" height="7" rx="1.8" fill="#9be9a8" style="animation-delay:440ms"/><rect class="sq-pivot prj" x="172" y="218" width="11" height="7" rx="1.8" fill="#40c463" style="animation-delay:495ms"/>
   
 </svg>
