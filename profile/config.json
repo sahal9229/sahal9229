@@ -4,6 +4,7 @@
   "role": "Data Scientist & Data Engineer building ML & ELT pipelines",
   "location": "Bangalore, India",
   "photo": "profile/photo.jpg",
+  "photoGridSize": 64,
   "photoCrop": {
     "left": 226,
     "top": 216,

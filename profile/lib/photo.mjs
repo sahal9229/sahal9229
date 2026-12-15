@@ -2,13 +2,13 @@ import path from 'node:path';
 import sharp from 'sharp';
 
 /**
- * Compute 7 accent shades for the 40x40 face mosaic.
+ * Compute 7 accent shades for the face mosaic.
  * Light mode: shade 0 (darkest photo features: hair/eyes) -> deepest dark red,
  *             shade 6 (brightest skin highlights) -> soft blush red.
  * Dark mode:  shades flip luminance direction so bright skin highlights glow
  *             in bright coral-red while dark hair/eyes stay deep maroon above empty.
  */
-function getSevenFaceShades(mode, theme) {
+function getSevenFaceShades(mode) {
   if (mode === 'light') {
     return [
       '#6E060A',
@@ -20,8 +20,6 @@ function getSevenFaceShades(mode, theme) {
       '#F8C7BF',
     ];
   }
-  // Dark mode: 7 shades from dark maroon (hair/shadows) to bright coral (skin highlights)
-  // Flipped order relative to light mode's darkness-intensity so the face stays positive & crisp!
   return [
     '#3B080C',
     '#5A0D12',
@@ -34,7 +32,7 @@ function getSevenFaceShades(mode, theme) {
 }
 
 /**
- * Sample `photoPath` into a 40x40 grid of level values:
+ * Sample `photoPath` into a `GRID x GRID` (default 64x64) grid of level values:
  * -1 = plain/outer background (rendered as empty square),
  *  0..6 = 7 accent shades from darkest pixel to brightest pixel.
  */
@@ -56,7 +54,7 @@ export async function processPhotoGrid(rootDir, config) {
     extractOpts = { left, top, width: size, height: size };
   }
 
-  const GRID = 40;
+  const GRID = Math.max(40, Math.min(80, Number(config.photoGridSize) || 64));
   const { data } = await sharp(absPath)
     .rotate()
     .extract(extractOpts)
@@ -65,7 +63,6 @@ export async function processPhotoGrid(rootDir, config) {
     .raw()
     .toBuffer({ resolveWithObject: true });
 
-  // Sample top-corner sky/background baseline luminance
   const cornerIdx = [0, GRID - 1, GRID, 2 * GRID - 1];
   const cornerLum =
     cornerIdx.reduce((acc, idx) => {
@@ -77,6 +74,7 @@ export async function processPhotoGrid(rootDir, config) {
 
   const isBg = new Uint8Array(GRID * GRID);
   const lums = new Float32Array(GRID * GRID);
+  const half = (GRID - 1) / 2;
 
   for (let row = 0; row < GRID; row++) {
     for (let col = 0; col < GRID; col++) {
@@ -87,11 +85,10 @@ export async function processPhotoGrid(rootDir, config) {
       const lum = 0.299 * r + 0.587 * g + 0.114 * b;
       lums[idx] = lum;
 
-      // Normalized coordinates centered on face
-      const nx = (col - 19.5) / 19.5; // -1..1
-      const ny = (row - 20.5) / 19.5; // -1..1
+      const nx = (col - half) / half;
+      const ny = (row - (half + 0.025 * GRID)) / half;
       const headEll = (nx / 0.72) ** 2 + (ny / 0.88) ** 2;
-      const neckRect = Math.abs(nx) <= 0.48 && row >= 30;
+      const neckRect = Math.abs(nx) <= 0.48 && row >= Math.round(GRID * 0.75);
       const isCoolOrGreenBg = b > r - 2 || g > r + 4;
       const isNeutralSky = Math.abs(r - b) < 16 && lum > Math.min(182, cornerLum - 28);
 
@@ -99,7 +96,7 @@ export async function processPhotoGrid(rootDir, config) {
         isBg[idx] = 1;
       } else if (headEll > 0.96 && !neckRect && (isCoolOrGreenBg || lum > 130)) {
         isBg[idx] = 1;
-      } else if (row <= 9 && lum > 142 && Math.abs(r - b) < 16) {
+      } else if (row <= Math.round(GRID * 0.23) && lum > 138 && Math.abs(r - b) < 18) {
         isBg[idx] = 1;
       } else if (Math.abs(nx) > 0.82 && !neckRect && (isCoolOrGreenBg || lum > 140)) {
         isBg[idx] = 1;
@@ -107,7 +104,6 @@ export async function processPhotoGrid(rootDir, config) {
     }
   }
 
-  // Normalize foreground luminance range (with slight contrast stretch) into 0..6
   const fgLums = [];
   for (let i = 0; i < GRID * GRID; i++) {
     if (!isBg[i]) fgLums.push(lums[i]);
@@ -134,9 +130,9 @@ export async function processPhotoGrid(rootDir, config) {
   return {
     gridSize: GRID,
     cells,
-    getColor(level, mode, theme) {
-      if (level < 0) return theme.squares[0];
-      const shades = getSevenFaceShades(mode, theme);
+    getColor(level, mode) {
+      if (level < 0) return null;
+      const shades = getSevenFaceShades(mode);
       return shades[level];
     },
   };

@@ -34,20 +34,30 @@ async function renderHeaderCard(mode, theme, config, photoGrid) {
   const roleText = config.role;
   const metaText = `${config.location}  ·  @${config.username}`;
 
-  // Left: 40x40 face mosaic
+  // Left: high-res NxN face mosaic (default 64x64)
+  const faceGrid = photoGrid.gridSize;
   const faceX0 = 38;
   const faceY0 = 41;
-  const facePitch = 8.5;
-  const faceSize = 7;
+  const boxSize = 338.5;
+  const facePitch = boxSize / faceGrid;
+  const faceSize = +(facePitch * 0.82).toFixed(2);
+  const faceRx = +(Math.max(0.8, faceSize * 0.22)).toFixed(2);
+  const delayStepMs = Math.max(8, Math.round(1100 / (faceGrid * 2)));
+
+  const maxDiag = (faceGrid - 1) * 2;
+  const delayClasses = Array.from(
+    { length: maxDiag + 1 },
+    (_, d) => `.d${d}{animation-delay:${d * delayStepMs}ms}`
+  ).join('');
 
   const faceRects = photoGrid.cells
     .map(({ row, col, level }) => {
       const x = (faceX0 + col * facePitch).toFixed(1);
       const y = (faceY0 + row * facePitch).toFixed(1);
-      const fill = photoGrid.getColor(level, mode, theme);
-      const delayMs = (row + col) * 14;
+      const fill = photoGrid.getColor(level, mode) || theme.squares[0];
+      const diag = row + col;
       const cls = level < 0 ? 'px-bg' : 'px';
-      return `<rect class="sq-pivot ${cls}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="1.6" fill="${fill}" style="animation-delay:${delayMs}ms"/>`;
+      return `<rect class="sq-pivot ${cls} d${diag}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="${faceRx}" fill="${fill}"/>`;
     })
     .join('\n');
 
@@ -102,6 +112,7 @@ async function renderHeaderCard(mode, theme, config, photoGrid) {
   }).join('');
 
   const extraCss = `
+    ${delayClasses}
     .px { animation: pxPop 12s ease-in-out infinite; }
     .px-bg { animation: pxBgPop 12s ease-in-out infinite; }
     .bgc { animation: bgContrib 12s ease-in-out infinite; }
@@ -590,6 +601,8 @@ async function renderStreakCard(mode, theme, data) {
     .map((c, i) => `<rect x="${756 + i * 16}" y="232" width="12" height="12" rx="2.5" fill="${c}"/>`)
     .join('');
 
+  const formatDays = (n) => `${n} ${n === 1 ? 'day' : 'days'}`;
+
   // Right-side 3 stat cards
   const panels = [
     {
@@ -600,13 +613,13 @@ async function renderStreakCard(mode, theme, data) {
     },
     {
       title: 'Current Streak',
-      value: `${streaks.current.length} days`,
+      value: formatDays(streaks.current.length),
       sub: formatDateRange(streaks.current.startDate, streaks.current.endDate),
       highlight: false,
     },
     {
       title: 'Longest Streak',
-      value: `${streaks.longest.length} days`,
+      value: formatDays(streaks.longest.length),
       sub: formatDateRange(streaks.longest.startDate, streaks.longest.endDate),
       highlight: true,
     },
