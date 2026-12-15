@@ -78,12 +78,6 @@
   ],
   "links": [
     {
-      "label": "Instagram",
-      "handle": "@m_sahal._",
-      "url": "https://www.instagram.com/m_sahal._/",
-      "icon": "siInstagram"
-    },
-    {
       "label": "GitHub",
       "handle": "sahal9229",
       "url": "https://github.com/sahal9229",
@@ -100,6 +94,12 @@
       "handle": "msahalhere@gmail.com",
       "url": "mailto:msahalhere@gmail.com",
       "icon": "siGmail"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@m_sahal._",
+      "url": "https://www.instagram.com/m_sahal._/",
+      "icon": "siInstagram"
     }
   ],
   "theme": {

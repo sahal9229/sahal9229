@@ -34,10 +34,10 @@
 </p>
 
 <p align="center">
-<a href="https://www.instagram.com/m_sahal._/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="Instagram: @m_sahal._" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
-<a href="https://github.com/sahal9229"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="GitHub: sahal9229" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
-<a href="https://www.linkedin.com/in/muhammed-sahal-k-k-99b96736a/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="LinkedIn: Muhammed Sahal" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
-<a href="mailto:msahalhere@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Email: msahalhere@gmail.com" src="profile/cards/link-4-light.svg" width="23%"></picture></a>
+<a href="https://github.com/sahal9229"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg"><img alt="GitHub: sahal9229" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
+<a href="https://www.linkedin.com/in/muhammed-sahal-k-k-99b96736a/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg"><img alt="LinkedIn: Muhammed Sahal" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+<a href="mailto:msahalhere@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg"><img alt="Email: msahalhere@gmail.com" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
+<a href="https://www.instagram.com/m_sahal._/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg"><img alt="Instagram: @m_sahal._" src="profile/cards/link-4-light.svg" width="23%"></picture></a>
 </p>
 
 <p align="center">
