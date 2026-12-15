@@ -1,0 +1,120 @@
+{
+  "username": "sahal9229",
+  "shortName": "SAHAL",
+  "role": "Data Scientist & Data Engineer building ML & ELT pipelines",
+  "location": "Bangalore, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "left": 226,
+    "top": 216,
+    "size": 310
+  },
+  "about": [
+    {
+      "message": "feat: build end-to-end ELT pipelines & multi-agent flows",
+      "date": "2026-12"
+    },
+    {
+      "message": "chore: deep learning, orchestration & distributed systems",
+      "date": "2026-12"
+    },
+    {
+      "message": "ship: YOLOTraffic vehicle tracker & Loop Engineering CLI",
+      "date": "2026-11"
+    },
+    {
+      "message": "init: B.Sc. Physics -> Python, SQL & data storytelling",
+      "date": "2024-01"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "siPython" },
+    { "name": "SQL", "icon": "siPostgresql" },
+    { "name": "Bash", "icon": "siGnubash" },
+    { "name": "C", "icon": "siC" },
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "Airflow", "icon": "siApacheairflow" },
+    { "name": "Spark", "icon": "siApachespark" },
+    { "name": "dbt", "icon": "custom:dbt" },
+    { "name": "Scikit", "icon": "siScikitlearn" },
+    { "name": "YOLO", "icon": "siUltralytics" },
+    { "name": "OpenCV", "icon": "siOpencv" },
+    { "name": "Flask", "icon": "siFlask" },
+    { "name": "Pandas", "icon": "siPandas" },
+    { "name": "NumPy", "icon": "siNumpy" },
+    { "name": "Jupyter", "icon": "siJupyter" },
+    { "name": "Git", "icon": "siGit" }
+  ],
+  "projects": [
+    {
+      "name": "Loop Engineering",
+      "url": "https://github.com/sahal9229/Loop-engineering-",
+      "description": "Autonomous build-review-iterate pipeline pairing two AI CLIs in a closed feedback loop.",
+      "language": "Bash",
+      "tags": ["AI Agents", "Automation", "CLI"]
+    },
+    {
+      "name": "YOLOTraffic",
+      "url": "https://github.com/sahal9229/YOLOTraffic",
+      "description": "Real-time vehicle detection and custom multi-object tracker for video and CCTV feeds.",
+      "language": "Python",
+      "tags": ["YOLOv8", "OpenCV", "NumPy"]
+    },
+    {
+      "name": "WhoAmI",
+      "url": "https://github.com/sahal9229/WhoAmI-",
+      "description": "Personality prediction web app powered by a Random Forest classifier and Flask API.",
+      "language": "Python",
+      "tags": ["Flask", "Scikit-learn", "ML"]
+    },
+    {
+      "name": "ML Lab",
+      "url": "https://github.com/sahal9229/ML",
+      "description": "Annotated Jupyter notebooks taking apart linear regression and decision trees from scratch.",
+      "language": "Jupyter",
+      "tags": ["Scikit-learn", "Matplotlib", "Notebooks"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@m_sahal._",
+      "url": "https://www.instagram.com/m_sahal._/",
+      "icon": "siInstagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "sahal9229",
+      "url": "https://github.com/sahal9229",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "Muhammed Sahal",
+      "url": "https://www.linkedin.com/in/muhammed-sahal-k-k-99b96736a/",
+      "icon": "custom:linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "msahalhere@gmail.com",
+      "url": "mailto:msahalhere@gmail.com",
+      "icon": "siGmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

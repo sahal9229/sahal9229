@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="Loop Engineering — Autonomous build-review-iterate pipeline pairing two AI CLIs in a closed feedback loop.">
+  <title>Loop Engineering — Autonomous build-review-iterate pipeline pairing two AI CLIs in a closed feedback loop.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAARwABAAAAAACQAAAAQVAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoYQhQULHgABNgIkAzgEIAWEJgcgDAcbPQfIngNu0zzipSPiFl3iVTQSNi/i+xNB/X6933PuXYIAoQJAhSRJsd1nE1aRiYqLAlwjQiosid2vv39fZ72fDIQeOYJH3XEPyPOa562cFroB6n8Af9j9X5Zf+GpNbfbDxudkUKjIOB2FaMkBKnAMQsVFZnw8ELfVwMKQcK2SqqPbLoj6xRqjBD6UQB2QZEJBKKkINTUhUDVSFbRGY3JBmhx6QKBqDgXKyWzsBDEzBjmI7Q4jBhlfSzxBuzgxHhqBNASCHEDZW5SEAu487aZ0W07pPGU3gM2zAOIgMEIGkKjIeMPATasA3DTWVPbf/x+J/qnRORbQjT9fSJPTd4yVLISyhIEomIhyLhafQTh6mhhBLWGgJJmQog0QSBDF1AVpN0D6DhIyDEQVGCjJbqC/PFTJWGomETGkCVM9rLGxv9D7qivhogvOO+tMAW0TokcLNMHI/nNfiLHAUGDgzQBJ6iEQjxcIRL04vFrbzBjcP6esWVLPLDTUlQL4QLW84cj5z58j+r58qV349Im6zrPMCy8qMz++3If63mecfwt27UC1C49Q7MqY0fmYcf6q0PKB6TVPZr5y7D3+gCIhYVDUsmo0Uo26RW0BsqRqdloscavuvPy4k1TlJsCmik/EuHZa1Q29N7BM4gptde8e0vGjh6jvUeaFB9Dp+r4nRoUPy0bKPgtHIfZqNcqZgc6KJsbm4fIjOQ+PsTXq6OTuQ84WwRK3XTS8nL1uyVWoquH3cTir/OL/yPU78Wvtp5vbULTyrtJiULqCk8QwXqlc8NXcraTEV5udozheKKXpmDhTR6NxWTiLC6aTj5W3Jmvv3Z0C8+Qlsr5KZTGq7fhwL7nax2D3dGtZPugoa6IsHq44UEBBZ9RoI4gqP8RFDCOM1QoH7AiDPss+YM2B6c73JbLq/n+pGzpDk/gJWeeAnclTeYcp71dTt86Gi2le1hHLS+vxMY+YPhiYPEfWWv352hZ/ZJRo3a5lkzS6nu2Djr7mRF1dorn+MqTJUlDU6D/2TYYtIM3OCtpzENK8vKYXuj2Yu+RfGjX7CK+f3zrbbv7q6e+L1KZe6mehKIHgXRrS7hPK8ysAkrmbaTcESvBBDDSg4zaBWatpYeA3AV4JNF1TdleR5XaZhJrzMpFX0PVhRGGk5ygp66LMPHsoNxmOCobT0IomqqcL6gajorIuaqmrfsy2DGw1bhRhjN4MwghSiFcEKSZuhkHEDIUpBNKYaWbjxozrojBuRJhHxJRp5O5PYRi6MdDRCfWYS8Li79ZfyEBBKFCK02cfqzRuwqIpU7wYBlppxLhWEMlAQaPNVOsdEhEiNcrNQm/cuKlb6laW42ZMmCbQo0cMefpzs4K6hYwb1SOg3B4TrW2oMv56YQDB/2H0tqRLAAA=') format('woff2');}
+    svg { font-family: 'JetBrains Mono', monospace; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    .sq-pivot { transform-box: fill-box; transform-origin: center; }
+    
+    .prj { animation: prjPop 11s ease-in-out infinite; }
+    .prj-body { animation: prjFade 11s ease-in-out infinite; }
+    @keyframes prjPop {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4%, 13% { opacity: 0.12; transform: scale(0.35); }
+      20% { opacity: 1; transform: scale(1.12); }
+      24% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes prjFade {
+      0%, 100% { opacity: 1; }
+      4%, 12% { opacity: 0.2; }
+      20% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="213" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.2"/>
+  
+    <g class="prj-body">
+      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="52" y="38" font-size="18.5" font-weight="700" fill="#1E0B0C">Loop Engineering</text>
+      <rect x="574" y="20" width="28" height="28" rx="6" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="588" y="39" font-size="14" font-weight="400" text-anchor="middle" fill="#9A0B10">↗</text>
+
+      <text x="28" y="78" font-size="13.5" font-weight="400" fill="#7A5E5A">Autonomous build-review-iterate pipeline pairing two AI</text>
+      <text x="28" y="100" font-size="13.5" font-weight="400" fill="#7A5E5A">CLIs in a closed feedback loop.</text>
+
+      <line x1="28" y1="136" x2="602" y2="136" stroke="#EAD3CC" stroke-width="1"/>
+      <rect x="28" y="164" width="11" height="11" rx="2.5" fill="#9A0B10"/>
+      <text x="46" y="174" font-size="12.5" font-weight="400" fill="#1E0B0C">Bash</text>
+      
+        <rect x="353.8" y="158" width="88.2" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="397.90000000000003" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#7A5E5A">AI Agents</text>
+      
+
+        <rect x="450" y="158" width="96" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="498" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#7A5E5A">Automation</text>
+      
+
+        <rect x="554" y="158" width="48" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="578" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#7A5E5A">CLI</text>
+      
+    </g>
+    <rect class="sq-pivot prj" x="28" y="194" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:0ms"/><rect class="sq-pivot prj" x="42" y="194" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:55ms"/><rect class="sq-pivot prj" x="56" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:110ms"/><rect class="sq-pivot prj" x="70" y="194" width="10" height="6" rx="1.5" fill="#9A0B10" style="animation-delay:165ms"/><rect class="sq-pivot prj" x="84" y="194" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:220ms"/><rect class="sq-pivot prj" x="98" y="194" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:275ms"/><rect class="sq-pivot prj" x="112" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:330ms"/><rect class="sq-pivot prj" x="126" y="194" width="10" height="6" rx="1.5" fill="#9A0B10" style="animation-delay:385ms"/><rect class="sq-pivot prj" x="140" y="194" width="10" height="6" rx="1.5" fill="#F7C6BF" style="animation-delay:440ms"/><rect class="sq-pivot prj" x="154" y="194" width="10" height="6" rx="1.5" fill="#F08A80" style="animation-delay:495ms"/>
+  
+</svg>

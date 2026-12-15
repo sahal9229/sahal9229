@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="WhoAmI — Personality prediction web app powered by a Random Forest classifier and Flask API.">
+  <title>WhoAmI — Personality prediction web app powered by a Random Forest classifier and Flask API.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAAPMABAAAAAAB4AAAANxAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAZBEICoQEgycLEgABNgIkAxIEIAWEJgcgDAcb+QVRFFEl+yKBp2J5uSES4C2OUANqWn2o2g7FIFS8ME6fSwQf9+a+90tKLeMVKFQqfYoHKOBnASrgpXJEE6AA3V2udOaeFNQ9gxH1hCjZfD+2HACoCKDi6Z+gaDIpqXSEMLxVbEGkSXhwf/8DnMOO/J8/ly5SfA8nPuNRFG76dZvdNUg10JFHcxUfRYOcHuDpCZ443jB2wQt8EIFBQEqhEGq1EOi3KAU6nMZO2KSEfzEI9NumQnW8GnVjghfCYEinMpv8UpGtJACO2ei4xkYpSPrY0vAXOWoAD1aRanfnKdphWIXuf5bI7VzFqvVC6JWYRGETdbt2AeHmjbnRiDBpnULIGAUIJESdX2QD8g8kCkyiBSatcwGMikBjVZk6Pew8yFd5r/vik6euuuhCAe4/xL/YCOgFo0AvHvENKAEp6GGS3r7BmjJeExWGR/AQ0810DuDu24tJF+dTMMI0g0KBoTDgYdx36dYtuHLnTvJASiXGDTL9l2/f7rvNzZsJvXg9hk6cu38Jn1yAZOj9s8yJacg6D2v2zxG0gxNisw17XP4Qxo2dWFxEaKJGBy2AffPz3SfnEFqgs30z8g8rtz6u7FO//ObOVhx3Vv/9ZnizVBrW/Bn6vWf+n/HelVcMA/Urbn0wQiKNjrKWRhQEHTlBSWlbFBUpidAFXc0rJ7LEqHIWoXI2Kl+EptXdbym7LKWyuaGqbdQ14Ng9yGaZTTWZvZCp4utjkSlHa7DUFLXKviZj6jMKGsrueK8n74mPO51yvf96yu74eA/pBPpN1Xxm7mj5sXJfgai6hsvxZccxznWzlec5lsWx1kDWscwtAAAACACo7HX6MkfySHjhv000/ROAtdn7lwEA1lanfxeK6dQA/Qso1BIEP9bNpoPrRjaA2J8X2egn1y9Ck0zVQKDXnV5P6sGLFRIDWgpR9uHLbwZh0Q9Ivb6gcOAIlLaNQmVetVDbJBMFg6ah1usLRgzq/41GMbhCeIzxqiMY4+YwoQfHwcZOUI8jKOczxsHLrwnhRRiVI9wmdeP4+DkQXhIsE5aVdaIj4azEHtp0BeqVK9jQxPkvn1qBmLKd7yohCZbFQxKdFYwr5IC7tPIhnDgTBBJlAgR2hA9/Kw07gWCKXz4zMxsHgV3AOJMJhIfZqNd8RV+LZsv757BASH4L8fDK0wAA') format('woff2');}
+    svg { font-family: 'JetBrains Mono', monospace; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    .sq-pivot { transform-box: fill-box; transform-origin: center; }
+    
+    .prj { animation: prjPop 11s ease-in-out infinite; }
+    .prj-body { animation: prjFade 11s ease-in-out infinite; }
+    @keyframes prjPop {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4%, 13% { opacity: 0.12; transform: scale(0.35); }
+      20% { opacity: 1; transform: scale(1.12); }
+      24% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes prjFade {
+      0%, 100% { opacity: 1; }
+      4%, 12% { opacity: 0.2; }
+      20% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="213" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+  
+    <g class="prj-body">
+      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="52" y="38" font-size="18.5" font-weight="700" fill="#FBF3EC">WhoAmI</text>
+      <rect x="574" y="20" width="28" height="28" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="588" y="39" font-size="14" font-weight="400" text-anchor="middle" fill="#FF5A5E">↗</text>
+
+      <text x="28" y="78" font-size="13.5" font-weight="400" fill="#A98F8B">Personality prediction web app powered by a Random</text>
+      <text x="28" y="100" font-size="13.5" font-weight="400" fill="#A98F8B">Forest classifier and Flask API.</text>
+
+      <line x1="28" y1="136" x2="602" y2="136" stroke="#2E1A1C" stroke-width="1"/>
+      <rect x="28" y="164" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+      <text x="46" y="174" font-size="12.5" font-weight="400" fill="#FBF3EC">Python</text>
+      
+        <rect x="369.4" y="158" width="57" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="397.9" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">Flask</text>
+      
+
+        <rect x="434.4" y="158" width="111.6" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="490.2" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">Scikit-learn</text>
+      
+
+        <rect x="554" y="158" width="48" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="578" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">ML</text>
+      
+    </g>
+    <rect class="sq-pivot prj" x="28" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:180ms"/><rect class="sq-pivot prj" x="42" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:235ms"/><rect class="sq-pivot prj" x="56" y="194" width="10" height="6" rx="1.5" fill="#5A0D12" style="animation-delay:290ms"/><rect class="sq-pivot prj" x="70" y="194" width="10" height="6" rx="1.5" fill="#9A1218" style="animation-delay:345ms"/><rect class="sq-pivot prj" x="84" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:400ms"/><rect class="sq-pivot prj" x="98" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:455ms"/><rect class="sq-pivot prj" x="112" y="194" width="10" height="6" rx="1.5" fill="#5A0D12" style="animation-delay:510ms"/><rect class="sq-pivot prj" x="126" y="194" width="10" height="6" rx="1.5" fill="#9A1218" style="animation-delay:565ms"/><rect class="sq-pivot prj" x="140" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:620ms"/><rect class="sq-pivot prj" x="154" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:675ms"/>
+  
+</svg>

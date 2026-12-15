@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="ML Lab — Annotated Jupyter notebooks taking apart linear regression and decision trees from scratch.">
+  <title>ML Lab — Annotated Jupyter notebooks taking apart linear regression and decision trees from scratch.</title>
+  <style><![CDATA[
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAANkABAAAAAABqgAAAMJAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwARBEICoJYgjgLDgABNgIkAw4EIAWEJgcgDAcbYAXIngV2y0eIpyJ+pH3Va9iYDHURD8/b9XXua0z/qoHoRQgxljoIF1IEpVPX79f2nXpUVOWr70cs2nRCoeSLhMSQLkRCps7z87+wbOCcOtsIosVnPK/ScRZI3w508iqQFLidbiO+4AHous1A0KdDyCc6PGSIRHT1fL1EoDEgCaEkBDKd5ZHZc9f3IaQMBQiSvhp5gqmZwxTqkABkUzmtTxUV0k3TBRbx6diqN6aDRANlh4sLZwJ4Qnd06f/aL/1vivbuyOPffUbqm75Ed34h1CS05kFvnnP7RCTAgdOUSpJCaz4lIUVzgECCqKY6aT1If4CEElrzCrTmMxyoqUnobgNdQHfrqELxi1eKLwEgREEzUAWNUcVx4DZAGRBCkqh26ZK3a5pX8nIT7cKaR59sc//T3dZFfVnc8Jniuq2PnD76ScSamz51Vp7bs+9mN73dPvvss/zmT6QsskHXf7z25s8ispvqrn9nB7JvQCar5FbnzTewIgQ+sm74UD71fa7/YN+XV/YOnobhL++Z66kvOnf+4q5Z7vnyzE8jK2cauZk0bsexzR4vhPkaVm7H/uSP8JodJ+s7yhHzMaz/5CEDVm0+hDYunF1xyB6699e5iVM2LNVsGZg5MGjWW9+vevdbDKcN88vW5yqdDzxUrzxUurFL/a/n0h5jUZ/b7c1elO51/TeNXtc9bH3fTaPWA0AgjS3vHXRjj23J8f9D3tLv8NXPcw/BV9X3/zlelNKm0p9QlUDwIFZaH0DX0gsQuj/SeqcEw4ZtwJOpulPNy6rAK5Uk5G5SEuUG1H2/kNDZN5LU1JGSsV6Rsr6ukYqOFuGq3moZQWNtkaqaOtJMY9lv1FwEKxk0FN0KRFFJGEc4EoEIreKgWTaKROfYYNAZOswyqFiHODaHxKAr69WpV4+epFkWsCyiSzdm1ayxjTyNr2/OMZju2bckZb26h1227wBulgPtbbYkMg6T3TfDhUQGG1KaK78QZHKM6tJFIEEiF60Tw6Dponm7bnRaeCm3Ir1AqL8exc+XbwUAAA==') format('woff2');}
+    svg { font-family: 'JetBrains Mono', monospace; }
+    text { font-family: 'JetBrains Mono', monospace; }
+    .sq-pivot { transform-box: fill-box; transform-origin: center; }
+    
+    .prj { animation: prjPop 11s ease-in-out infinite; }
+    .prj-body { animation: prjFade 11s ease-in-out infinite; }
+    @keyframes prjPop {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      4%, 13% { opacity: 0.12; transform: scale(0.35); }
+      20% { opacity: 1; transform: scale(1.12); }
+      24% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes prjFade {
+      0%, 100% { opacity: 1; }
+      4%, 12% { opacity: 0.2; }
+      20% { opacity: 1; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  ]]></style>
+  <rect x="0.5" y="0.5" width="629" height="213" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.2"/>
+  
+    <g class="prj-body">
+      <rect x="28" y="26" width="14" height="14" rx="3.5" fill="#E1141A"/>
+      <text x="52" y="38" font-size="18.5" font-weight="700" fill="#FBF3EC">ML Lab</text>
+      <rect x="574" y="20" width="28" height="28" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="588" y="39" font-size="14" font-weight="400" text-anchor="middle" fill="#FF5A5E">↗</text>
+
+      <text x="28" y="78" font-size="13.5" font-weight="400" fill="#A98F8B">Annotated Jupyter notebooks taking apart linear</text>
+      <text x="28" y="100" font-size="13.5" font-weight="400" fill="#A98F8B">regression and decision trees from scratch.</text>
+
+      <line x1="28" y1="136" x2="602" y2="136" stroke="#2E1A1C" stroke-width="1"/>
+      <rect x="28" y="164" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+      <text x="46" y="174" font-size="12.5" font-weight="400" fill="#FBF3EC">Jupyter</text>
+      
+        <rect x="290.19999999999993" y="158" width="111.6" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="345.99999999999994" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">Scikit-learn</text>
+      
+
+        <rect x="409.79999999999995" y="158" width="96" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="457.79999999999995" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">Matplotlib</text>
+      
+
+        <rect x="513.8" y="158" width="88.2" height="24" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="557.9" y="174" font-size="11" font-weight="400" text-anchor="middle" fill="#A98F8B">Notebooks</text>
+      
+    </g>
+    <rect class="sq-pivot prj" x="28" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:270ms"/><rect class="sq-pivot prj" x="42" y="194" width="10" height="6" rx="1.5" fill="#5A0D12" style="animation-delay:325ms"/><rect class="sq-pivot prj" x="56" y="194" width="10" height="6" rx="1.5" fill="#9A1218" style="animation-delay:380ms"/><rect class="sq-pivot prj" x="70" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:435ms"/><rect class="sq-pivot prj" x="84" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:490ms"/><rect class="sq-pivot prj" x="98" y="194" width="10" height="6" rx="1.5" fill="#5A0D12" style="animation-delay:545ms"/><rect class="sq-pivot prj" x="112" y="194" width="10" height="6" rx="1.5" fill="#9A1218" style="animation-delay:600ms"/><rect class="sq-pivot prj" x="126" y="194" width="10" height="6" rx="1.5" fill="#E1141A" style="animation-delay:655ms"/><rect class="sq-pivot prj" x="140" y="194" width="10" height="6" rx="1.5" fill="#FF5A5E" style="animation-delay:710ms"/><rect class="sq-pivot prj" x="154" y="194" width="10" height="6" rx="1.5" fill="#5A0D12" style="animation-delay:765ms"/>
+  
+</svg>
