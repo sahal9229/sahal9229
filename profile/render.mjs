@@ -50,19 +50,20 @@ async function renderHeaderCard(mode, theme, config, photoGrid) {
     (_, d) => `.d${d}{animation-delay:${d * delayStepMs}ms}`
   ).join('');
 
+  const portraitBgSquare = mode === 'dark' ? '#0c301a' : '#c6f3d0';
+  const portraitBoxBg = theme.card;
+  const portraitBoxBorder = mode === 'dark' ? '#1b5e34' : '#86efac';
+
   const faceRects = photoGrid.cells
-    .filter(({ level }) => level >= 0)
     .map(({ row, col, level }) => {
       const x = (faceX0 + col * facePitch).toFixed(1);
       const y = (faceY0 + row * facePitch).toFixed(1);
-      const fill = photoGrid.getColor(level, mode);
+      const fill = level < 0 ? portraitBgSquare : photoGrid.getColor(level, mode);
       const diag = row + col;
-      return `<rect class="sq-pivot px d${diag}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="${faceRx}" fill="${fill}"/>`;
+      const cls = level < 0 ? 'px-bg' : 'px';
+      return `<rect class="sq-pivot ${cls} d${diag}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="${faceRx}" fill="${fill}"/>`;
     })
     .join('\n');
-
-  const portraitBoxBg = mode === 'dark' ? '#0b2c18' : '#dcfce7';
-  const portraitBoxBorder = mode === 'dark' ? '#1b5e34' : '#86efac';
 
   // Right: 5x7 pixel font name on 43x11 contribution-style grid
   const nameMatrix = rasterizeName5x7(config.shortName);
