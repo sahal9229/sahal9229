@@ -51,15 +51,18 @@ async function renderHeaderCard(mode, theme, config, photoGrid) {
   ).join('');
 
   const faceRects = photoGrid.cells
+    .filter(({ level }) => level >= 0)
     .map(({ row, col, level }) => {
       const x = (faceX0 + col * facePitch).toFixed(1);
       const y = (faceY0 + row * facePitch).toFixed(1);
-      const fill = photoGrid.getColor(level, mode) || theme.squares[0];
+      const fill = photoGrid.getColor(level, mode);
       const diag = row + col;
-      const cls = level < 0 ? 'px-bg' : 'px';
-      return `<rect class="sq-pivot ${cls} d${diag}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="${faceRx}" fill="${fill}"/>`;
+      return `<rect class="sq-pivot px d${diag}" x="${x}" y="${y}" width="${faceSize}" height="${faceSize}" rx="${faceRx}" fill="${fill}"/>`;
     })
     .join('\n');
+
+  const portraitBoxBg = mode === 'dark' ? '#0b2c18' : '#dcfce7';
+  const portraitBoxBorder = mode === 'dark' ? '#1b5e34' : '#86efac';
 
   // Right: 5x7 pixel font name on 43x11 contribution-style grid
   const nameMatrix = rasterizeName5x7(config.shortName);
@@ -144,7 +147,7 @@ async function renderHeaderCard(mode, theme, config, photoGrid) {
   `;
 
   const body = `
-    <rect x="26" y="29" width="363" height="363" rx="10" fill="${theme.card}" stroke="${theme.border}" stroke-width="1"/>
+    <rect x="26" y="29" width="363" height="363" rx="10" fill="${portraitBoxBg}" stroke="${portraitBoxBorder}" stroke-width="1.2"/>
     ${faceRects}
     ${nameSquares.join('\n')}
     <line x1="418" y1="272" x2="1244" y2="272" stroke="${theme.border}" stroke-width="1"/>

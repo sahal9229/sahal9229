@@ -21,9 +21,9 @@ function getSevenFaceShades(mode) {
     ];
   }
   return [
-    '#0b2e16',
-    '#0e4429',
-    '#145a32',
+    '#05180c',
+    '#0a2d17',
+    '#124c27',
     '#1f7a3e',
     '#26a641',
     '#39d353',
@@ -100,9 +100,47 @@ export async function processPhotoGrid(rootDir, config) {
         isBg[idx] = 1;
       } else if (Math.abs(nx) > 0.82 && !neckRect && (isCoolOrGreenBg || lum > 140)) {
         isBg[idx] = 1;
+      } else if (col < Math.round(GRID * 0.24) && row > Math.round(GRID * 0.56) && lum > 118) {
+        isBg[idx] = 1;
       }
     }
   }
+
+  // Trim 1px bright anti-aliased halo on outer hair/head perimeter
+  const haloTrim = new Uint8Array(isBg);
+  for (let row = 1; row < GRID - 1; row++) {
+    for (let col = 1; col < GRID - 1; col++) {
+      const idx = row * GRID + col;
+      if (isBg[idx]) continue;
+      const touchesBg =
+        isBg[(row - 1) * GRID + col] ||
+        isBg[(row + 1) * GRID + col] ||
+        isBg[row * GRID + col - 1] ||
+        isBg[row * GRID + col + 1];
+      if (touchesBg && row < Math.round(GRID * 0.58) && lums[idx] > 112) {
+        haloTrim[idx] = 1;
+      }
+    }
+  }
+  isBg.set(haloTrim);
+
+  // Remove isolated 1-2px specks sticking out from the head silhouette
+  const speckTrim = new Uint8Array(isBg);
+  for (let row = 1; row < GRID - 1; row++) {
+    for (let col = 1; col < GRID - 1; col++) {
+      const idx = row * GRID + col;
+      if (isBg[idx]) continue;
+      let fgNeighbors = 0;
+      for (let dr = -1; dr <= 1; dr++) {
+        for (let dc = -1; dc <= 1; dc++) {
+          if (dr === 0 && dc === 0) continue;
+          if (!isBg[(row + dr) * GRID + (col + dc)]) fgNeighbors++;
+        }
+      }
+      if (fgNeighbors <= 2) speckTrim[idx] = 1;
+    }
+  }
+  isBg.set(speckTrim);
 
   const fgLums = [];
   for (let i = 0; i < GRID * GRID; i++) {
