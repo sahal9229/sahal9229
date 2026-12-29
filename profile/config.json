@@ -1,7 +1,8 @@
 {
   "username": "sahal9229",
   "shortName": "SAHAL",
-  "role": "Data Scientist & Data Engineer building ML & ELT pipelines",
+  "displayName": "Muhammed Sahal KK",
+  "role": "Aspiring Data Scientist | Python | SQL | ML | Turning Data into Decisions.",
   "location": "Bangalore, India",
   "photo": "profile/photo.jpg",
   "photoGridSize": 64,
@@ -10,6 +11,13 @@
     "top": 216,
     "size": 310
   },
+  "avatarCrop": {
+    "left": 145,
+    "top": 198,
+    "size": 480
+  },
+  "heroCaption": "The level is my real contribution grid; the ship eats every busy day.",
+  "heroFooter": "the ship flies my real contribution grid and eats every busy day",
   "about": [
     {
       "message": "feat: build end-to-end ELT pipelines & multi-agent flows",
@@ -105,23 +113,31 @@
   "theme": {
     "light": {
       "card": "#ffffff",
-      "surface": "#f6f8fa",
+      "surface": "#f3f6fa",
+      "track": "#e2e8f0",
       "border": "#d0d7de",
-      "text": "#1f2328",
-      "secondaryText": "#656d76",
-      "accent": "#0969da",
-      "highlight": "#1a7f37",
+      "borderAccent": "#7dd3fc",
+      "text": "#0f172a",
+      "secondaryText": "#475569",
+      "muted": "#64748b",
+      "accent": "#0284c7",
+      "amber": "#d97706",
+      "highlight": "#16a34a",
       "squares": ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
     },
     "dark": {
-      "card": "#0d1117",
-      "surface": "#161b22",
-      "border": "#30363d",
-      "text": "#e6edf3",
-      "secondaryText": "#8b949e",
-      "accent": "#4493f8",
+      "card": "#02060f",
+      "surface": "#060d1b",
+      "track": "#131e31",
+      "border": "#192438",
+      "borderAccent": "#284066",
+      "text": "#f1f5f9",
+      "secondaryText": "#94a3b8",
+      "muted": "#5b6b84",
+      "accent": "#38bdf8",
+      "amber": "#fbbf24",
       "highlight": "#39d353",
-      "squares": ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
+      "squares": ["#0d1826", "#0e4429", "#006d32", "#26a641", "#39d353"]
     }
   }
 }

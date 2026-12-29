@@ -175,3 +175,35 @@ export async function processPhotoGrid(rootDir, config) {
     },
   };
 }
+
+/**
+ * Crop and encode the profile photo as a compact base64 JPEG data URI
+ * so SVGs stay 100% self-contained (zero external image requests).
+ */
+export async function getAvatarDataUri(rootDir, config, { size = 256, quality = 88 } = {}) {
+  const absPath = path.resolve(rootDir, config.photo || 'profile/photo.jpg');
+  const meta = await sharp(absPath).rotate().metadata();
+  const cropCfg = config.avatarCrop || config.photoCrop;
+
+  let extractOpts;
+  if (cropCfg && Number.isFinite(cropCfg.size)) {
+    const cropSize = Math.min(cropCfg.size, meta.width, meta.height);
+    const left = Math.max(0, Math.min(cropCfg.left ?? 0, meta.width - cropSize));
+    const top = Math.max(0, Math.min(cropCfg.top ?? 0, meta.height - cropSize));
+    extractOpts = { left, top, width: cropSize, height: cropSize };
+  } else {
+    const cropSize = Math.round(Math.min(meta.width, meta.height) * 0.65);
+    const left = Math.round((meta.width - cropSize) / 2);
+    const top = Math.round((meta.height - cropSize) * 0.25);
+    extractOpts = { left, top, width: cropSize, height: cropSize };
+  }
+
+  const buf = await sharp(absPath)
+    .rotate()
+    .extract(extractOpts)
+    .resize(size, size, { kernel: 'lanczos3' })
+    .jpeg({ quality, mozjpeg: true })
+    .toBuffer();
+
+  return `data:image/jpeg;base64,${buf.toString('base64')}`;
+}

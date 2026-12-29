@@ -11,6 +11,8 @@ const GRAPHQL_QUERY = `
 query ProfileData($login: String!) {
   user(login: $login) {
     login
+    name
+    bio
     followers {
       totalCount
     }
@@ -30,7 +32,14 @@ query ProfileData($login: String!) {
       totalCount
       nodes {
         name
+        description
+        url
         stargazerCount
+        pushedAt
+        primaryLanguage {
+          name
+          color
+        }
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
           edges {
             size
@@ -116,9 +125,31 @@ async function main() {
 
   const languages = [...languageMap.values()].sort((a, b) => b.size - a.size);
 
+  const topRepos = [...repos]
+    .filter((r) => r.name !== user.login)
+    .sort((a, b) => {
+      const starDiff = (b.stargazerCount || 0) - (a.stargazerCount || 0);
+      if (starDiff !== 0) return starDiff;
+      return String(b.pushedAt || '').localeCompare(String(a.pushedAt || ''));
+    })
+    .slice(0, 6)
+    .map((r) => ({
+      name: r.name,
+      description: r.description || '',
+      url: r.url || `https://github.com/${user.login}/${r.name}`,
+      stars: r.stargazerCount || 0,
+      language: r.primaryLanguage?.name || null,
+      languageColor: r.primaryLanguage?.color || null,
+    }));
+
   const output = {
     fetchedAt: new Date().toISOString(),
     username: user.login,
+    profile: {
+      name: user.name || config.displayName || user.login,
+      bio: user.bio || config.role || '',
+      followers: user.followers?.totalCount ?? 0,
+    },
     stats: {
       commits: user.contributionsCollection?.totalCommitContributions ?? 0,
       pullRequests: user.pullRequests?.totalCount ?? 0,
@@ -127,6 +158,7 @@ async function main() {
       repos: user.repositories?.totalCount ?? repos.length,
       followers: user.followers?.totalCount ?? 0,
     },
+    topRepos,
     languages,
     calendar: user.contributionsCollection?.contributionCalendar ?? {
       totalContributions: 0,

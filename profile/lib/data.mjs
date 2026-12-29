@@ -65,20 +65,33 @@ function buildSampleCalendar() {
 function getSampleData(username) {
   return {
     username,
-    stats: {
-      commits: 342,
-      pullRequests: 18,
-      issues: 14,
-      stars: 29,
-      repos: 16,
-      followers: 24,
+    profile: {
+      name: 'Muhammed Sahal KK',
+      bio: 'Aspiring Data Scientist | Python | SQL | ML | Turning Data into Decisions',
+      followers: 2,
     },
+    stats: {
+      commits: 238,
+      pullRequests: 0,
+      issues: 0,
+      stars: 4,
+      repos: 47,
+      followers: 2,
+    },
+    topRepos: [
+      { name: 'Omarchy_system_monitor', description: '', url: `https://github.com/${username}/Omarchy_system_monitor`, stars: 1, language: 'Python', languageColor: '#3572A5' },
+      { name: 'enterprise-employee-handbook-rag', description: 'An employee handbook question-answering system using hybrid RAG and Cross-Encoder reranking', url: `https://github.com/${username}/enterprise-employee-handbook-rag`, stars: 1, language: 'Python', languageColor: '#3572A5' },
+      { name: 'ds-ml-skills', description: '', url: `https://github.com/${username}/ds-ml-skills`, stars: 1, language: null, languageColor: null },
+      { name: 'Pulse_Throttle', description: '', url: `https://github.com/${username}/Pulse_Throttle`, stars: 1, language: 'JavaScript', languageColor: '#f1e05a' },
+      { name: 'Oma_rust_files', description: '', url: `https://github.com/${username}/Oma_rust_files`, stars: 0, language: 'Rust', languageColor: '#dea584' },
+      { name: 'sahal-works-store', description: 'Sahal Works storefront - Malayalam reels products, Calicut', url: `https://github.com/${username}/sahal-works-store`, stars: 0, language: 'HTML', languageColor: '#e34c26' },
+    ],
     languages: [
-      { name: 'Python', size: 480000 },
-      { name: 'Jupyter Notebook', size: 220000 },
-      { name: 'Shell', size: 140000 },
-      { name: 'SQL', size: 100000 },
-      { name: 'C', size: 60000 },
+      { name: 'Rust', size: 763000, color: '#dea584' },
+      { name: 'JavaScript', size: 76000, color: '#f1e05a' },
+      { name: 'Python', size: 72000, color: '#3572A5' },
+      { name: 'Jupyter Notebook', size: 59000, color: '#DA5B0B' },
+      { name: 'CSS', size: 12000, color: '#663399' },
     ],
     calendar: buildSampleCalendar(),
   };
@@ -208,6 +221,24 @@ export function computeLanguageGrid(languages) {
   return raw
     .map((r) => ({ name: r.name, pct: r.floor }))
     .filter((r) => r.pct > 0);
+}
+
+/**
+ * Compute top N languages with rounded integer percentages and API colors.
+ */
+export function computeTopLanguages(languages, count = 5) {
+  const valid = (languages || []).filter((l) => l.size > 0);
+  if (!valid.length) return [];
+  const total = valid.reduce((s, l) => s + l.size, 0);
+  return [...valid]
+    .sort((a, b) => b.size - a.size)
+    .slice(0, count)
+    .map((l) => ({
+      name: l.name,
+      size: l.size,
+      pct: Math.max(1, Math.round((l.size / total) * 100)),
+      color: l.color || null,
+    }));
 }
 
 export async function loadProfileData(profileDir, config) {

@@ -43,3 +43,43 @@ export function renderIcon(iconKey, { x, y, size, color }) {
   }
   return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})">${CUSTOM_LINE_ICONS['custom:code'](color)}</g>`;
 }
+
+const LANGUAGE_ICON_MAP = {
+  Rust: { icon: 'siRust', color: '#dea584' },
+  JavaScript: { icon: 'siJavascript', color: '#f1e05a' },
+  TypeScript: { icon: 'siTypescript', color: '#3178c6' },
+  Python: { icon: 'siPython', color: '#4b9cd3' },
+  'Jupyter Notebook': { icon: 'siJupyter', color: '#f37626' },
+  Jupyter: { icon: 'siJupyter', color: '#f37626' },
+  CSS: { icon: 'siCss', color: '#a87ffb' },
+  HTML: { icon: 'siHtml5', color: '#e34c26' },
+  Shell: { icon: 'siGnubash', color: '#4eaa25' },
+  Bash: { icon: 'siGnubash', color: '#4eaa25' },
+  C: { icon: 'siC', color: '#a8b9cc' },
+  'C++': { icon: 'siCplusplus', color: '#f34b7d' },
+  Go: { icon: 'siGo', color: '#00add8' },
+  Java: { icon: 'siOpenjdk', color: '#f89820' },
+  SQL: { icon: 'siPostgresql', color: '#336791' },
+};
+
+const LIGHT_LANG_COLOR_OVERRIDES = {
+  Rust: '#c27849',
+  JavaScript: '#ca8a04',
+  Python: '#2563eb',
+  'Jupyter Notebook': '#ea580c',
+  CSS: '#7c3aed',
+  HTML: '#dc2626',
+  C: '#475569',
+};
+
+export function getLanguageMeta(langName, mode = 'dark', apiColor = null) {
+  const entry = langName ? LANGUAGE_ICON_MAP[langName] : null;
+  let color = entry?.color || apiColor || (mode === 'dark' ? '#64748b' : '#475569');
+  if (mode === 'light' && langName && LIGHT_LANG_COLOR_OVERRIDES[langName]) {
+    color = LIGHT_LANG_COLOR_OVERRIDES[langName];
+  }
+  return {
+    icon: entry?.icon || 'custom:code',
+    color,
+  };
+}

@@ -12,33 +12,14 @@ function buildHtml(config) {
   const readmeCards = (mode) => `
     <div class="readme-wrap ${mode}">
       <div class="mode-badge">${mode.toUpperCase()} MODE · GitHub README width (896px)</div>
-      <div class="row"><img src="/profile/cards/header-${mode}.svg" alt="Header" style="width:100%"></div>
-      <div class="row"><img src="/profile/cards/about-${mode}.svg" alt="About" style="width:100%"></div>
-      <div class="row"><img src="/profile/cards/stack-${mode}.svg" alt="Stack" style="width:100%"></div>
-      <div class="row pair">
-        <img src="/profile/cards/stats-${mode}.svg" alt="Stats" style="width:49%">
-        <img src="/profile/cards/languages-${mode}.svg" alt="Languages" style="width:49%">
-      </div>
-      <div class="row"><img src="/profile/cards/streak-${mode}.svg" alt="Streak" style="width:100%"></div>
-      <div class="row"><img src="/profile/cards/projects-heading-${mode}.svg" alt="Projects" style="width:100%"></div>
-      <div class="row pair">
-        <a href="${config.projects[0].url}" target="_blank" rel="noreferrer"><img src="/profile/cards/project-1-${mode}.svg" alt="${config.projects[0].name}" style="width:100%"></a>
-        <a href="${config.projects[1].url}" target="_blank" rel="noreferrer"><img src="/profile/cards/project-2-${mode}.svg" alt="${config.projects[1].name}" style="width:100%"></a>
-      </div>
-      <div class="row pair">
-        <a href="${config.projects[2].url}" target="_blank" rel="noreferrer"><img src="/profile/cards/project-3-${mode}.svg" alt="${config.projects[2].name}" style="width:100%"></a>
-        <a href="${config.projects[3].url}" target="_blank" rel="noreferrer"><img src="/profile/cards/project-4-${mode}.svg" alt="${config.projects[3].name}" style="width:100%"></a>
-      </div>
-      <div class="row links">
-        ${config.links
-          .slice(0, 4)
-          .map(
-            (l, i) =>
-              `<a href="${l.url}" target="_blank" rel="noreferrer"><img src="/profile/cards/link-${i + 1}-${mode}.svg" alt="${l.label}" style="width:100%"></a>`
-          )
-          .join('\n        ')}
-      </div>
-      <div class="row"><img src="/profile/cards/footer-${mode}.svg" alt="Footer" style="width:100%"></div>
+      <div class="row"><img src="/profile/cards/signal-run-${mode}.svg" alt="Signal Run" style="width:100%"></div>
+      <p class="caption">${config.heroCaption || 'The level is my real contribution grid; the ship eats every busy day.'}</p>
+      <div class="row"><img src="/profile/cards/pilot-${mode}.svg" alt="Pilot" style="width:100%"></div>
+      <div class="row"><img src="/profile/cards/missions-${mode}.svg" alt="Missions" style="width:100%"></div>
+      <div class="row"><img src="/profile/cards/powerups-${mode}.svg" alt="Power-Ups" style="width:100%"></div>
+      <div class="row"><img src="/profile/cards/flight-log-${mode}.svg" alt="Flight Log" style="width:100%"></div>
+      <p class="links">${(config.links || []).map((l) => `<a href="${l.url}" target="_blank" rel="noreferrer">${l.label}</a>`).join(' · ')}</p>
+      <p class="footer-note">Signal Run · auto-updated daily via GitHub Actions</p>
     </div>
   `;
 
@@ -47,14 +28,14 @@ function buildHtml(config) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>@${config.username} — Profile SVG Cards Preview</title>
+  <title>@${config.username} — Signal Run Profile Preview</title>
   <style>
     * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 28px 20px 60px;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-      background: #0d1117;
+      background: #010409;
       color: #e6edf3;
     }
     .toolbar {
@@ -78,7 +59,7 @@ function buildHtml(config) {
       font-size: 13px;
       font-weight: 600;
     }
-    button.active { background: #196fec; border-color: #4294f8; color: #fff; }
+    button.active { background: #0284c7; border-color: #38bdf8; color: #fff; }
     .stage {
       max-width: 1840px;
       margin: 0 auto;
@@ -107,21 +88,21 @@ function buildHtml(config) {
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.04em;
-      opacity: 0.7;
+      opacity: 0.65;
       margin-bottom: 14px;
     }
-    .row { margin-bottom: 14px; text-align: center; }
-    .row.pair { display: flex; justify-content: space-between; gap: 1.5%; }
-    .row.pair > a { width: 49%; display: block; }
-    .row.links { display: flex; justify-content: space-between; gap: 2%; }
-    .row.links > a { width: 23.5%; display: block; }
+    .row { margin-bottom: 18px; text-align: center; }
+    .caption { font-size: 15px; opacity: 0.9; margin: -4px 0 18px; }
+    .links a { color: #58a6ff; text-decoration: none; }
+    .readme-wrap.light .links a { color: #0969da; }
+    .footer-note { font-size: 12px; opacity: 0.65; margin: 10px 0 0; }
     img { display: block; height: auto; }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
   <div class="toolbar">
-    <h1>@${config.username} — GitHub Profile Cards Preview</h1>
+    <h1>@${config.username} — Signal Run Profile Preview</h1>
     <div class="controls">
       <button id="btn-both" class="active" onclick="setView('both')">Side by Side</button>
       <button id="btn-light" onclick="setView('light')">Light Only</button>
