@@ -206,6 +206,7 @@
 <rect class="sq-pivot fl-sq" x="732.0" y="119.2" width="21.8" height="21.8" rx="4.5" fill="#26a641" style="animation-delay:2274ms"/>
 <rect class="sq-pivot fl-sq" x="732.0" y="146.4" width="21.8" height="21.8" rx="4.5" fill="#26a641" style="animation-delay:2298ms"/>
 <rect class="sq-pivot fl-sq" x="732.0" y="173.6" width="21.8" height="21.8" rx="4.5" fill="#0e4429" style="animation-delay:2322ms"/>
+<rect x="732.0" y="200.8" width="21.8" height="21.8" rx="4.5" fill="#0d1826"/>
     <line x1="798" y1="96" x2="798" y2="274" stroke="#192438" stroke-width="1"/>
     
         <g>

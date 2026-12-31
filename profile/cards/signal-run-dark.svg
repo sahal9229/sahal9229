@@ -428,6 +428,7 @@
 <rect class="sq-pivot cell-eat" x="1214.9" y="100.9" width="18.8" height="18.8" rx="3.2" fill="#26a641" opacity="0.96" style="animation-delay:6150ms"/>
 <rect class="sq-pivot cell-eat" x="1214.9" y="123.8" width="18.8" height="18.8" rx="3.2" fill="#26a641" opacity="0.96" style="animation-delay:6180ms"/>
 <rect class="sq-pivot cell-eat" x="1214.9" y="146.8" width="18.8" height="18.8" rx="3.2" fill="#0e4429" style="animation-delay:6210ms"/>
+<rect x="1214.9" y="169.7" width="18.8" height="18.8" rx="3.2" fill="#0d1826"/>
     
     <g class="ship-flight">
       <!-- Soft radial aura behind ship -->
