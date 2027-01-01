@@ -12,7 +12,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/missions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/missions-light.svg"><img alt="Top repositories by stars for @sahal9229" src="profile/cards/missions-light.svg" width="100%"></picture>
 </p>
 
-<p><a href="https://github.com/sahal9229/Omarchy_system_monitor">Omarchy_system_monitor</a> · <a href="https://github.com/sahal9229/enterprise-employee-handbook-rag">enterprise-employee-handbook-rag</a> · <a href="https://github.com/sahal9229/Pulse_Throttle">Pulse_Throttle</a> · <a href="https://github.com/sahal9229/ds-ml-skills">ds-ml-skills</a> · <a href="https://github.com/sahal9229/yt-shorts-tech-bot-private">yt-shorts-tech-bot-private</a> · <a href="https://github.com/sahal9229/Oma_Smart_connect">Oma_Smart_connect</a></p>
+<p><a href="https://github.com/sahal9229/Omarchy_system_monitor">Omarchy_system_monitor</a> · <a href="https://github.com/sahal9229/enterprise-employee-handbook-rag">enterprise-employee-handbook-rag</a> · <a href="https://github.com/sahal9229/Pulse_Throttle">Pulse_Throttle</a> · <a href="https://github.com/sahal9229/ds-ml-skills">ds-ml-skills</a> · <a href="https://github.com/sahal9229/yt-shorts-tech-bot-private">yt-shorts-tech-bot-private</a> · <a href="https://github.com/sahal9229/Fastapi_Social_Media">Fastapi_Social_Media</a></p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/powerups-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/powerups-light.svg"><img alt="Top programming languages for @sahal9229" src="profile/cards/powerups-light.svg" width="100%"></picture>
